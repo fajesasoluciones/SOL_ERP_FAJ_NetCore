@@ -1,0 +1,186 @@
+@{
+    ViewData["Title"] = "Gestión de Contratos";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="content-header">
+    <div class="container-fluid">
+        <div class="row mb-2">
+            <div class="col-sm-6">
+                <h1>Control y Gestión de Contratos</h1>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="card card-purple card-outline">
+            <div class="card-header">
+                <h3 class="card-title">Listado de Contratos</h3>
+            </div>
+            <div class="card-body">
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <input type="text" id="TxtFiltro" class="form-control" placeholder="Buscar por cliente...">
+                            <span class="input-group-append">
+                                <button type="button" class="btn btn-primary btnBuscar"><i class="fas fa-search"></i> Buscar</button>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-right">
+                        <button type="button" class="btn btn-success btnNuevo"><i class="fas fa-plus"></i> Nuevo Contrato</button>
+                    </div>
+                </div>
+
+                <div id="DivListaContratos">
+                    <!-- Table populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal Registro Contrato -->
+<div class="modal fade" id="modalRegistroContrato" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static">
+    <div class="modal-dialog modal-xl" role="document">
+        <div class="modal-content">
+            <div class="modal-header bg-purple text-white">
+                <h5 class="modal-title">Registro de Contrato</h5>
+                <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="txtid_contrato">
+                <div class="row">
+                    <div class="col-md-6">
+                         <div class="form-group">
+                            <label>Cliente (*)</label>
+                            <input type="text" id="txtNombreCliente" class="form-control" maxlength="100">
+                        </div>
+                    </div>
+                     <div class="col-md-3">
+                        <div class="form-group">
+                            <label>Fecha Inicio (*)</label>
+                            <input type="date" id="txtFechaInicio" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                            <label>Fecha Fin (*)</label>
+                            <input type="date" id="txtFechaFin" class="form-control">
+                        </div>
+                    </div>
+                </div>
+                 <div class="row">
+                    <div class="col-md-3">
+                        <div class="form-group">
+                             <label>Precio (*)</label>
+                             <input type="text" id="txtPrecio" class="form-control text-right" placeholder="0.00">
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="form-group">
+                             <label>Cant. Agentes</label>
+                             <input type="number" id="txtCantidadAgentes" class="form-control text-center">
+                        </div>
+                    </div>
+                     <div class="col-md-3">
+                        <div class="form-group">
+                             <label>Cant. Supervisores</label>
+                             <input type="number" id="txtCantidadSupervisores" class="form-control text-center">
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                         <div class="form-group">
+                            <div class="custom-control custom-checkbox mt-4">
+                                <input type="checkbox" class="custom-control-input" id="chk_RequiereArmamento">
+                                <label class="custom-control-label" for="chk_RequiereArmamento">Requiere Armamento</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- More fields as per JS -->
+                 <div class="row">
+                     <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Tipo Implementaria</label>
+                            <input type="text" id="TxtTipoImplementaria" class="form-control">
+                        </div>
+                    </div>
+                     <div class="col-md-6">
+                        <div class="form-group">
+                            <label>Horario Servicio</label>
+                            <input type="text" id="TxtHorarioServicio" class="form-control">
+                        </div>
+                    </div>
+                 </div>
+
+                 <div class="row">
+                      <div class="col-md-4">
+                        <div class="form-group">
+                            <label>Categoría Servicio (*)</label>
+                            <select id="CboCategoriaServicio" class="form-control select2"></select>
+                        </div>
+                    </div>
+                     <div class="col-md-4">
+                        <div class="form-group">
+                            <label>Cuenta Contable</label>
+                            <select id="CboCuentaContable" class="form-control select2"></select>
+                        </div>
+                    </div>
+                     <div class="col-md-4">
+                        <div class="form-group">
+                            <label>Centro de Costo</label>
+                            <select id="CboCentroCosto" class="form-control select2"></select>
+                        </div>
+                    </div>
+                 </div>
+                 
+                 <div class="row">
+                      <div class="col-md-4">
+                        <div class="form-group">
+                            <label>Cant. Locales</label>
+                            <input type="number" id="txtCantidadLocales" class="form-control">
+                        </div>
+                    </div>
+                      <div class="col-md-4">
+                        <div class="form-group">
+                            <label>Firmado Por</label>
+                            <select id="CboFirmadoPor" class="form-control select2"></select>
+                        </div>
+                    </div>
+                     <div class="col-md-4">
+                         <label>Comprobante</label>
+                         <div class="form-group">
+                            <div class="form-check form-check-inline">
+                              <input class="form-check-input" type="radio" name="inlineRadioOptions" id="sex1" value="01">
+                              <label class="form-check-label" for="sex1">Factura</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                              <input class="form-check-input" type="radio" name="inlineRadioOptions" id="sex2" value="99">
+                              <label class="form-check-label" for="sex2">Recibo</label>
+                            </div>
+                        </div>
+                     </div>
+                 </div>
+                 
+                 <div class="form-group">
+                     <label>Observaciones</label>
+                     <textarea id="TxtObservacion" class="form-control" rows="3"></textarea>
+                 </div>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                <button type="button" class="btn btn-primary" id="BtnGuardarContrato">Guardar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/Seguridad/P_Contrato_Seguridad.js"></script>
+}

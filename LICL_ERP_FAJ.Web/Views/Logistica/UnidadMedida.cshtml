@@ -1,0 +1,76 @@
+@{
+    ViewData["Title"] = "Unidad de Medida";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="card card-purple card-outline">
+            <div class="card-header">
+                <h3 class="card-title">Unidad Medida</h3>
+                <div class="card-tools">
+                    <button type="button" class="btn btn-tool" data-card-widget="collapse">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="row form-group">
+                    <div class="col-md-12">
+                        <div class="row form-group">
+                            <div class="col-md-4">
+                                <input id="txtBuscaUnidadMedida" class="form-control" placeholder="Buscar por Descripción" />
+                            </div>
+                            <div class="col-md-2">
+                                <button id="btnConsultar" class="btn btn-success btn-block"><i class="fa fa-search"></i> Consultar</button>
+                            </div>
+                            <div class="col-md-2">
+                                <button id="btnNuevo" class="btn btn-primary btn-block"><i class="fa fa-plus-circle"></i> Nuevo</button>
+                            </div>
+                        </div>
+                        <div id="DivListaUnidadMedida"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="nuevoUnidadMedida" data-backdrop="static" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-purple text-white">
+                <div id="lblTitulo"><h4 class="modal-title">REGISTRAR UNIDAD MEDIDA</h4></div>
+                <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group row">
+                    <label class="col-sm-3 col-form-label"><span class="text-danger">(*)</span>Código Sunat</label>
+                    <div class="col-sm-9">
+                        <select id="cboCodSunat" class="form-control select2" style="width: 100%;"></select>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label for="txtDescripcion" class="col-sm-3 col-form-label"><span class="text-danger">(*)</span>Descripción</label>
+                    <div class="col-sm-9">
+                        <input type="text" class="form-control" maxlength="100" id="txtDescripcion" placeholder="Descripción">
+                        <input type="hidden" id="txtCodUnidadMedida">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="mr-auto text-danger font-italic font-weight-bold">(*) Campos obligatorios</div>
+                <button id="btnGuardar" class="btn btn-primary"><i class="fa fa-check"></i> Guardar</button>
+                <button id="btnCerrar" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-times"></i> Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/Logistica/P_UnidadMedida.js"></script>
+}

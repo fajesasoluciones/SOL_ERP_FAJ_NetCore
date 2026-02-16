@@ -1,0 +1,937 @@
+﻿
+
+.HL01 A:link
+{
+	padding: 5px 0px 0px 5px;
+	margin: 0px;
+	border: 1px solid #C8C8C8;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none; 
+	font-weight: bold;
+	background-color: #901613;
+	width: 170px;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+	z-index:50;
+}
+
+.HL01 A:visited
+{
+	padding: 5px 0px 0px 5px;
+	margin: 0px;
+	border: 1px solid #C8C8C8;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #901613;
+	width: 170px;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+}
+
+.HL01 A:hover
+{
+	padding: 5px 0px 0px 5px;
+	margin: 0px;
+	border: 1px solid #C8C8C8;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #b60a16;
+	width: 170px;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+}
+.HL02 A:link
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	text-decoration: none;
+}
+
+.HL02 A:visited
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	text-decoration: none;
+}
+
+.HL02 A:hover
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #901613;
+	text-decoration: underline;
+}
+
+.HL05 A:link
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	text-decoration: none;
+	background-color: #E6E6E6;
+}
+
+.HL05 A:visited
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	text-decoration: none;
+	background-color: #E6E6E6;
+}
+
+.HL05 A:hover
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #901613;
+	text-decoration: underline;
+	background-color: #E6E6E6;
+}
+
+
+.Boton011
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+	background-color: #808080;
+	border: 1px solid #C0C0C0;
+	padding: 1px 4px 2px 4px;
+	margin: 0px;
+	width: 80px;
+	position: relative;
+	height: 45px;
+}
+
+.Boton02
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+	background-color: #808080;
+	border: 1px solid #C0C0C0;
+	
+}
+
+.HL03 A:link
+{
+	padding: 5px 5px 0px 5px;
+	margin: 0px;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+	z-index: 50;
+	width: auto;
+	background-image: url(   '../Imagenes/Barra02.jpg' );
+	background-repeat: repeat-x;
+}
+
+.HL03 A:visited
+{
+	padding: 5px 5px 0px 5px;
+	margin: 0px;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	width: auto;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+	background-image: url( '../Imagenes/Barra02.jpg' );
+	background-repeat: repeat-x;
+}
+
+.HL03 A:hover
+{
+	padding: 5px 5px 0px 5px;
+	margin: 0px;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #b60a16;
+	width: auto;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+}
+
+.HL04 A:link
+{
+	padding: 5px 5px 0px 5px;
+	margin: 0px;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #901613;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+	z-index: 50;
+	width: auto;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-top-color: #FFFFFF;
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+	border-bottom-color: #FFFFFF;
+}
+
+.HL04 A:visited
+{
+	padding: 5px 5px 0px 5px;
+	margin: 0px;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #901613;
+	width: auto;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-top-color: #FFFFFF;
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+	border-bottom-color: #FFFFFF;
+}
+
+.HL04 A:hover
+{
+	padding: 5px 5px 0px 5px;
+	margin: 0px;
+	font-size: 11px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: #b60a16;
+	width: auto;
+	height: 20px;
+	border-collapse: collapse;
+	display: block;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-top-color: #FFFFFF;
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+	border-bottom-color: #FFFFFF;
+}
+
+.Titular1
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #484848;
+	font-family: Verdana;
+    }
+.Titular1 a:link
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #484848;
+	font-family: Verdana;
+	text-decoration: none;	
+}
+.Titular1 a:visited
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #484848;
+	font-family: Verdana;
+	text-decoration: none;	
+}
+.Titular1 a:hover
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #484848;
+	font-family: Verdana;	
+	text-decoration: underline;
+}
+
+
+.Titular2
+{
+	font-weight: bold;
+	font-size: 11px;
+	color: #0a6cce;
+	font-family: Verdana;
+}
+
+
+.Titular3
+{
+	font-weight: bold;
+	font-size: 15px;
+	color: black;
+	font-family: Arial;
+}
+.Titular4
+{
+	font-weight: normal;
+	font-size: 14px;
+	color: black;
+	font-family: Arial;
+}
+
+
+.Texto1
+{
+	font-size: 10px;
+	color: black;
+	font-family: Verdana;
+}
+.Texto12
+{
+	font-size: 12px;
+	color: black;
+	font-family: Verdana;
+}
+.Texto1 a:link
+{
+	font-weight: normal;
+	font-size: 10px;
+	color: black;
+	font-family: Verdana, Arial;
+	text-decoration: none;
+}
+.Texto1 a:visited
+{
+	font-weight: normal;
+	font-size: 10px;
+	color: black;
+	font-family: Verdana, Arial;
+	text-decoration: none;
+}
+.Texto1 a:hover
+{
+	font-size: 10px;
+	color: #484848;
+	font-family: Verdana, Arial;
+	text-decoration: underline;
+}
+
+.Texto2
+{
+	font-size: 10px;
+	color: black;
+	font-family: Verdana;
+}
+.Texto2 a:link
+{
+	font-weight: normal;
+	font-size: 10px;
+	color: black;
+	font-family: Verdana, Arial;
+	text-decoration: none;
+}
+.Texto2 a:visited
+{
+	font-weight: normal;
+	font-size: 10px;
+	color: black;
+	font-family: Verdana, Arial;
+	text-decoration: none;
+}
+.Texto2 a:hover
+{
+	font-size: 10px;
+	color: #484848;
+	font-family: Verdana, Arial;
+	text-decoration: underline;
+}
+
+.Link1
+{
+	font-size: 10px;
+	color: #0a6cce;
+	font-family: Verdana;
+}
+.Link1 a:link
+{
+	font-weight: normal;
+	font-size: 10px;
+	color: #0a6cce;
+	font-family: Verdana, Arial;
+	text-decoration: none;
+}
+.Link1 a:visited
+{
+	font-weight: normal;
+	font-size: 10px;
+	color: #0a6cce;
+	font-family: Verdana, Arial;
+	text-decoration: none;
+}
+.Link1 a:hover
+{
+	font-size: 10px;
+	color: #0a6cce;
+	font-family: Verdana, Arial;
+	text-decoration: underline;
+}
+
+#Tabla1
+{
+	font-weight: bold;
+	font-size: 10px;
+	color: black;
+	font-family: Verdana;
+}
+
+.body 
+{	font-weight: 900;
+}
+
+.Texto01
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	}
+.PrettyMenu .AspNet-Menu-Vertical
+{
+    position:relative;
+    top: 3em;
+    left: 0;
+    z-index: 300;
+}
+
+.Texto01Oscuro
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	font-weight: bold;
+	text-transform: uppercase;
+}
+.Texto02
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #BB2E27;
+	font-weight: 700;
+}
+.TextSubtitulo
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style:normal;    
+	color: #BB2E27;
+}
+.Texto01Error
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #B60A16;
+	font-weight: bold;
+}
+.Texto03
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #ffffff;
+	background-color: #901613;
+}
+.Texto04
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	background-color: #E6E6E6;
+}
+
+.Texto05
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #ffffff;	
+	background-color: #901613;
+}
+
+.Texto06
+{
+	font-family: arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	color: #454545;
+	text-decoration: underline; 
+}
+
+.Texto07
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #454545;
+	background-color: #F8F8F8;
+}
+
+
+.Texto08
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	background-color: #FFD2D2;
+	font-weight: bold;
+}
+
+.Texto09
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	background-color: #DCDCDC;
+}
+
+.Texto10
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	background-color: #EBEBEB;
+}
+
+
+.Texto11
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	background-color: #FFC8C8;
+	font-weight: bold;
+}
+
+
+.Texto12
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #454545;
+	background-color: #FFD2D2;	
+}
+
+.Texto13
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #383838;
+	background-color: #FFB9B9;
+	font-weight: bold;
+}
+.Texto14
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	background-color: #808080;
+	font-weight: bold;
+}
+.Texto15
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	background-color: #CDCDCD;
+	font-weight: bold;
+	
+	text-transform: uppercase;
+}
+
+
+.Caja_1
+{
+	border-right: #336699 1px solid;
+	border-top: #336699 1px solid;
+	font-size: 10px;
+	border-left: #336699 1px solid;
+	border-bottom: #336699 1px solid;
+	font-family: Verdana;
+	width:320px
+}
+.Caja_2
+{
+	border: 1px solid #336699;
+    font-size: 11px;
+	font-family: Verdana;
+	
+	}
+.Caja_23
+{
+	border: 1px solid #336699;
+    font-size: 11px;
+	font-family: Verdana;
+	text-transform: uppercase;
+	}
+	.Caja_22
+{
+	border: 1px solid #336699;
+    font-size: 11px;
+	font-family: Verdana;
+	background :#FFEFCE;
+	text-transform: uppercase;
+	}
+	
+.Caja_3
+{
+	border-right: #336699 1px solid;
+	border-top: #336699 1px solid;
+	font-size: 10px;
+	border-left: #336699 1px solid;
+	border-bottom: #336699 1px solid;
+	font-family: Verdana;
+	width:40px
+}
+
+.Caja01
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	border: 1px solid #454545;
+	padding: 2px;
+	margin-left: 0px;
+	margin-right: 1px;
+	margin-top: 1px;
+}
+
+.Caja03
+{
+	color: #990000;
+	border: 1px solid #454545;
+	text-align: center;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+.Caja04
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	border: 1px solid #454545;
+	padding: 2px;
+	margin: 1px;
+	text-transform: uppercase;
+	cursor : text ;
+}
+
+.Caja02
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	border: 1px solid #454545;
+	padding: 2px;
+	margin: 1px;
+	text-transform: uppercase;
+}
+
+.Titulo01
+{
+	font-family: arial, Helvetica, sans-serif;
+	font-size: 20px;
+	font-weight: bold;
+	color: #454545;
+}
+
+.Titulo02
+{
+	font-family: arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #901613;
+}
+
+
+
+.Boton01 
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+	background-color: #808080;
+	border: 1px solid #C0C0C0;
+	padding: 1px 4px 2px 4px;
+	margin: 0px;
+	width: 94px;
+	position: relative;
+	height: 33px;
+    top: 40px;
+    left: -161px;
+    }
+
+.Boton02
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+	background-color: #808080;
+	border: 1px solid #C0C0C0;
+	padding: 1px 4px 2px 4px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+
+.Boton03
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #D70000;
+	font-weight: bold;
+	background-color: #F3F3F3;
+	border: 1px solid #D70000;
+	padding: 1px 4px 2px 4px;
+	width: 84px;
+	position: relative;
+    top: 0px;
+    left: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+.Boton04
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+	background-color: #901613;
+	border: 1px solid #901613;
+	height:18px;
+}
+.Boton05
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #D70000;
+	font-weight: bold;
+	background-color: #F3F3F3;
+	border: 1px solid Black;
+	padding: 1px 4px 2px 4px;
+	width: 84px;
+	position: relative;
+    top: 0px;
+    left: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+
+.Boton06
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: Black;
+	font-weight: bold;
+	background-color: #F3F3F3;
+	border: 1px solid Black;
+	padding: 1px 4px 2px 4px;
+	width: 84px;
+	position: relative;
+    top: 0px;
+    left: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+.Boton_1
+{
+	border-right: #336699 1px solid;
+	border-top: #336699 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #336699 1px solid;	
+	color: white;
+	border-bottom: #336699 1px solid;
+	font-family: Verdana;
+	background-color: #336699;
+}
+
+.Borde_01
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	border: 1px dashed #454545;
+	padding: 2px;
+	margin: 1px;
+	color: #454545;
+	background-color: #dad8d9;
+}
+
+.Borde_02
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	border: 1px dashed #454545;
+	padding: 2px;
+	margin: 1px;
+	color: #454545;
+	background-color: #ffffff;
+	width: 580px;
+	height: 316px;
+}
+
+.Titulo03
+{
+	background-color: #E6E7E9;
+	font-size: 11px;
+	font-weight: bold;
+	font-family: arial, Helvetica, sans-serif;
+	color: #B60A16;	
+}
+.Titulo04
+{
+	font-size: 11px;
+	font-weight: bold;
+	font-family: arial, Helvetica, sans-serif;
+	color:#B60A16;	
+}
+.Titulo84
+{
+	font-size: 11px;
+	font-weight: bold;
+	font-family: arial, Helvetica, sans-serif;
+	color: Green;	
+}
+.FondoAplicacion
+{
+    background-color: Gray;
+    filter: alpha(opacity=70);
+    opacity: 0.7;
+}
+.H_Panel
+{
+    
+	border-width: 2px;
+	border-color: #800000;
+	margin: 2px;
+	color: Black;
+	background-color: #F3F3F3;
+	padding: 2px;
+	text-align: left;
+	font-weight: bold;
+	cursor: hand;
+}
+.fieldset
+{
+    
+	background-color: #F3F3F3;
+    }
+.fieldset1
+{
+    
+	background-color: #F3F3F3;
+    height: 200px;
+    width: 813px;
+}
+.fieldset2
+{
+    
+	background-color: #F3F3F3;
+    height: 135px;
+    width: 813px;
+}
+.fieldset3
+{
+    
+	background-color: #F3F3F3;
+    height: 80px;
+    width: 813px;
+}
+.mGrid
+
+{ 	font-weight: normal ; 
+    background-color: #fff;
+    margin: 5px 0 10px 0;
+    border: 1px solid #CB8501;
+    border-collapse: collapse;
+    
+}
+ 
+.GridAlternateRow
+
+{
+    
+	color: #000000;
+
+	background-color: #E8E8E8;
+
+	font-weight: normal;
+
+	font-size: 10px;
+
+}
+.mGrid td
+{
+	
+    padding: 2px;
+    border: solid 1px #CB8501;
+    font-size: 10px;
+    color: black;
+    font-family: Verdana;
+  
+}  
+
+.mGrid th
+{
+    
+    padding: 4px 2px;
+    color: #FFFFFF;
+    background: #990000 none no-repeat top;
+    border-left: solid 1px #525252;
+    font-size: 11px;
+    font-family: Verdana;
+    border-left-color: #990000;
+    font-weight: normal; 
+}  
+
+.mGrid .alt
+{
+    background: #F0F0F0 url(grd_alt.png) repeat-x top;
+}  
+
+.mGrid .SelectedRowStyle
+{
+    background: #FF9D3C;
+} 
+.mGrid .pgr { background: #424242 url(grd_pgr.png) repeat-x top; }  
+.mGrid .pgr table { margin: 5px 0; }  
+.mGrid .pgr td {   
+    border-width: 0;   
+    padding: 0 6px;   
+    border-left: solid 1px #666;   
+    font-weight: bold;   
+    color: #fff;   
+    line-height: 12px;   
+ }     
+  .mGrid .pgr a { color: #666; text-decoration: none; }  
+.mGrid .pgr a:hover { color: #000; text-decoration: none; }  

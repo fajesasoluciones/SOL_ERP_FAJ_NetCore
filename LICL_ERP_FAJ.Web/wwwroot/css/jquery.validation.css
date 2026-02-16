@@ -1,0 +1,38 @@
+label.error
+{
+    padding-left: 20px;
+    margin-left:10px;
+    background: url("../Imagenes/Unchecked.gif") no-repeat 0px 0px;
+    color:Red;
+    }
+div.error 
+{
+    position:relative;
+    top:-10px;
+    left:50px;
+     border:2px solid #C0C097;
+        background-color:#fff;
+        color:white;
+        padding:3px;
+        text-align:left;
+        z-index:1000;
+        color:#333333;
+     font:100% arial,helvetica,clean,sans-serif;
+     font-size:15px;
+     font-weight:bold;  
+    }
+input.error
+{
+    background-color:#FF9F9F;
+    }
+    div.success 
+{
+        border:0px;
+    }
+label.success
+{
+        background: url("../Imagenes/Checked.gif") no-repeat 0px 0px;
+        color:Blue;
+        padding-left: 20px;
+        margin-left:10px;
+    }

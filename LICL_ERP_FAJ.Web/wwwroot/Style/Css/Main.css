@@ -1,0 +1,76 @@
+﻿/* Main.css */
+
+/* Mejorar la apariencia del navbar */
+.navbar {
+    background-color: #343a40;
+    border-bottom: 1px solid #4b545c;
+}
+
+/* Mejorar la apariencia de los botones */
+.btn {
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+/* Mejorar la apariencia de los enlaces */
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+    a:hover {
+        color: #0056b3;
+        text-decoration: underline;
+    }
+
+/* Mejorar la apariencia del footer */
+.footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+}
+
+.input-error {
+    border: 2px solid red;
+    background-color: #ffe6e6;
+}
+
+/* CSS para hacer los títulos verticales */
+#tbl_CargoEstructura {
+    table-layout: fixed;
+    width: 100%;
+}
+
+    #tbl_CargoEstructura th.vertical-header {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        white-space: normal;
+        text-align: center !important;
+        vertical-align: middle !important;
+        height: 80px !important;
+        max-width: 20px;
+        padding: 2px;
+        font-size: 12px;
+        line-height: 1.2;
+        word-break: break-word;
+    }
+
+/* Opcional: aplica un ancho fijo y alto suficiente al encabezado */
+th.vertical-header {
+    height: 80px; /* Ajusta según necesidad */
+    width: 30px;
+    padding: 5px;
+}
+option.no-seleccionable {
+    color: #999;
+}
+
+/* Efecto visual para inputs con ingreso inválido */
+.input-invalido {
+    border: 2px solid #ff4d4d !important;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+

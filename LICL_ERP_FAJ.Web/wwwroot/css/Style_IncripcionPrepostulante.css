@@ -1,0 +1,33 @@
+﻿body {
+}
+.Contenido
+{
+    width:80%;
+    margin-right: auto;
+    margin-left: auto;
+    }
+.btnopciones
+{
+    width:30px;
+    height:30px;
+    margin-right:10px;
+    margin-bottom: 0px;
+}
+#tbl_confirmacion
+{
+   font-family:font-family: Arial, Helvetica, sans-serif;
+   font-size:12px;
+   width:60%;
+    }
+#men_codpago
+{
+    margin-left:auto;
+    margin-right:auto;
+    }
+.men_respuesta
+{
+    margin-left:auto;
+    margin-right:auto;
+    width:100%;
+    color:Red;
+    }

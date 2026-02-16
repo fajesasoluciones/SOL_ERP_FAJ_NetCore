@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LICL_ERP_FAJ.Core/LICL_ERP_FAJ.Core.csproj" />
+  <Project Path="LICL_ERP_FAJ.Data/LICL_ERP_FAJ.Data.csproj" />
+  <Project Path="LICL_ERP_FAJ.Web/LICL_ERP_FAJ.Web.csproj" />
+</Solution>

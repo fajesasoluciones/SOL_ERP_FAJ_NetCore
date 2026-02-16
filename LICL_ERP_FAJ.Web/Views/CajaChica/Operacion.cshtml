@@ -1,0 +1,122 @@
+@{
+    ViewData["Title"] = "Caja Chica - Operaciones";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="content">
+    <div class="container-fluid">
+        <div class="card card-purple card-outline">
+            <div class="card-header">
+                <h3 class="card-title">REGISTRO CAJA CHICA</h3>
+                <div class="card-tools">
+                    <button type="button" class="btn btn-tool" data-card-widget="collapse">
+                        <i class="fas fa-minus"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="row form-group">
+                    <div class="col-md-12">
+                         <div class="row form-group">
+                            <div class="col-md-4">
+                                <input id="txtSearch" class="form-control" placeholder="Buscar..." />
+                            </div>
+                            <div class="col-md-2">
+                                <button id="btnBuscar" class="btn btn-success btn-block"><i class="fa fa-search"></i> Buscar</button>
+                            </div>
+                            <div class="col-md-2">
+                                <button id="btnNuevo" class="btn btn-primary btn-block"><i class="fa fa-plus-circle"></i> Nuevo</button>
+                            </div>
+                            <div class="col-md-2">
+                                <button id="btnImprimir" class="btn btn-warning btn-block"><i class="fa fa-print"></i> Imprimir</button>
+                            </div>
+                        </div>
+                        <div id="DivListaOperaciones"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="ModalFormRegistro" data-backdrop="static" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-purple text-white">
+                <h5 class="modal-title">REGISTRO DE CAJA CHICA</h5>
+                <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="txtCodigo">
+                
+                <div class="form-group row">
+                    <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Descripción</label>
+                    <div class="col-sm-10">
+                        <input type="text" class="form-control" id="txtDescripcion" placeholder="Descripción">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Importe</label>
+                     <div class="col-sm-4">
+                        <input type="number" class="form-control" id="txtImporte" placeholder="0.00">
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Responsable</label>
+                    <div class="col-sm-4">
+                        <select id="CboResponsable" class="form-control select2"></select>
+                    </div>
+                     <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Área</label>
+                    <div class="col-sm-4">
+                        <select id="CboArea" class="form-control select2"></select>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                     <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Sede</label>
+                    <div class="col-sm-4">
+                        <select id="cbo_sede" class="form-control select2"></select>
+                    </div>
+                     <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Max. Comprobante</label>
+                    <div class="col-sm-4">
+                         <input type="number" class="form-control" id="txtMontoMaxComprobante" placeholder="0.00">
+                    </div>
+                </div>
+
+                 <div class="form-group row">
+                     <label class="col-sm-2 col-form-label"><span class="text-danger">(*)</span> Cta. Contable</label>
+                    <div class="col-sm-10">
+                        <select id="CboCuentaContable" class="form-control select2"></select>
+                    </div>
+                 </div>
+
+                 <div class="form-group row">
+                    <div class="col-sm-8 offset-sm-2">
+                         <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="pago1" value="01">
+                            <label class="form-check-label" for="pago1">Pago Haberes</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="pago2" value="02">
+                            <label class="form-check-label" for="pago2">Gastos</label>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+            <div class="modal-footer">
+                <div class="mr-auto text-danger font-italic font-weight-bold">(*) Campos obligatorios</div>
+                <button id="btnGuardar" class="btn btn-primary"><i class="fa fa-check"></i> Guardar</button>
+                <button id="btnCerrar" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-times"></i> Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/CajaChica/P_Operacion.js"></script>
+}

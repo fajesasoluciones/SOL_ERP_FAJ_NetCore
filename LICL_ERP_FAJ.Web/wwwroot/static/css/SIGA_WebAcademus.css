@@ -1,0 +1,208 @@
+﻿.navbar {
+    margin-bottom: 0px;
+}
+
+.container-fluid {
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+
+.table-profile {
+    padding-right: 0px;
+    padding-left: 0px;
+    margin-right: -15px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+    float: left;
+    background-color: Gray;
+}
+
+#right {
+    width: 20%;
+    height: 400px;
+    float: left;
+    background-color: Green;
+}
+
+.main_header {
+    background-color:#0655A3;
+    color: #fff;
+    /*#FF00569F*/
+}
+
+.main_header_pie {
+    background-color:#343A40;
+    color: #fff;
+    /*#FF00569F*/
+}
+
+
+
+    .main_header .logoempresa {
+        width: 310px;
+    }
+
+    .main_header .title {
+        font-weight: 100;
+        text-align: center;
+    }
+
+#main_menu {
+    height: 10%;
+    width: 100%;
+    background-color: LightBlue;
+}
+
+#main_content {
+    height: 60%;
+    width: 100%;
+    background-color: Cyan;
+}
+
+#main_foot {
+    height: 20%;
+    width: 100%;
+    background-color: Red;
+}
+
+.fieldset_Filtro {
+    border: 1px solid #ddd !important;
+    margin: 0;
+    xmin-width: 0;
+    padding-top: 10px;
+    padding-right: 10px;
+    position: relative;
+    border-radius: 4px;
+    background-color: #f5f5f5;
+    padding-left: 10px !important;
+}
+
+    .fieldset_Filtro > legend {
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 0px;
+        color: #0655A3;
+        width: 50%;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 5px 5px 5px 10px;
+        background-color: #ffffff;
+    }
+
+.modal-header {
+    padding: 9px 15px;
+    border-bottom: 1px solid #eee;
+    background-color: #0655A3;
+    color: #fff;
+    -webkit-border-top-left-radius: 5px;
+    -webkit-border-top-right-radius: 5px;
+    -moz-border-radius-topleft: 5px;
+    -moz-border-radius-topright: 5px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.row-column-equal {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+    .row-column-equal > [class*='col-'] {
+        display: flex;
+        flex-direction: column;
+    }
+
+/*Estilos GridView*/
+.SIGAGrid th {
+    padding: 4px 2px;
+    color: #fff;
+    background: #337ab7;
+    border: solid 1px #6d6d6f;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/*Estilos Formulario SIGA*/
+.SIGA_Form {
+    margin: 10px auto;
+    display: block;
+    position: relative;
+    border: 1px solid #337ab7;
+    border-top: none;
+}
+
+    .SIGA_Form header {
+        background-image: linear-gradient(to bottom, #337ab7 0%, #337ab7 100%);
+        background-repeat: repeat-x;
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#337ab7', endColorstr='#337ab7', GradientType=0);
+        border-bottom: 1px solid #337ab7;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.065);
+        color: #fff;
+    }
+
+/*Estilos para el control RadiobuttonList*/
+.radio.radiobuttonlist input[type="radio"],
+.checkbox.checkboxlist input[type="checkbox"] {
+    margin-left: 0;
+}
+
+.radio.radiobuttonlist label,
+.checkbox.checkboxlist label {
+    margin-bottom: 4px;
+    margin-left: 0;
+}
+
+.Moneda_Arqueo_Img {
+    height: 70px;
+    width: 150px;
+}
+
+/*Estilos GridView*/
+.SIGATableProgramacion th {
+    padding: 4px 2px;
+    color: #fff;
+    background: #0655A3;
+    border: solid 1px #6d6d6f;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.SIGATableProgramacion tr td {
+    height: 210px;
+}
+
+.item_panel_programacion {
+    float: left;
+    position: relative;
+    min-height: 1px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.item_panel_oferta_programacion {
+    float: left;
+    position: relative;
+    min-height: 1px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.panel_Parentprogramacion {
+    float: left;
+    position: relative;
+    min-height: 1px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.selected_panel_programacion {
+    border: 1px solid #C00;
+}

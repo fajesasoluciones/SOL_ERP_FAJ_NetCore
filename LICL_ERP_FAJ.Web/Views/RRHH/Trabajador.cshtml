@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Gestión de Personal";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Gestión de Personal (Trabajadores)</h6>
+        </div>
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <input type="text" class="form-control" id="txtNombre" placeholder="Buscar por Nombre" />
+                </div>
+                <div class="col-md-3">
+                    <input type="text" class="form-control" id="txtDni" placeholder="DNI" />
+                </div>
+                <div class="col-md-2">
+                    <button class="btn btn-primary" id="btnBuscar">Buscar</button>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Nombres y Apellidos</th>
+                            <th>DNI</th>
+                            <th>Cargo</th>
+                            <th>Inicio Contrato</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

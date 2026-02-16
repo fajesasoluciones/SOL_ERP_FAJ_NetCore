@@ -1,0 +1,42 @@
+﻿/* BEGIN RESULT EXAMN PAGE STYLES */
+.Page_ResultExamn {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+    .Page_ResultExamn .form-result {
+        max-width: 700px;
+        padding: 20px;
+        margin: 0 auto;
+        background-color: #fff;
+        border-radius: 3px;
+    }
+
+    .Page_ResultExamn .logo_empresa {
+        width: 500px;
+        height: 200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+/* END LOGIN PAGE STYLES */
+
+.field_table_footer {
+    padding-right: 0px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.field_value_table_footer {
+    padding-right: 0px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: right;
+    color: red;
+}
+
+/* Ocultar Columna en Gridview*/
+.hideGridColumn {
+    display: none;
+}

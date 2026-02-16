@@ -1,0 +1,189 @@
+﻿@using LICL_ERP_FAJ.Web.Models
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+    // Retrieve Menu Data from Session (populated during Login)
+    // In a real scenario, consider using a ViewComponent or Service
+    var menuJson = HttpContextAccessor.HttpContext.Session.GetString("resultMenu");
+    List<MenuItem> menuItems = new List<MenuItem>();
+    
+    // Logic to deserialize if we stored JSON, or just use a mock for now since we haven't implemented the Session serialization yet.
+    // For this step, I will leave the menu empty or mock it to ensure the layout renders first.
+    
+    // Recover User Info
+    var userName = User.Identity.Name;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - FAJESA ERP</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="~/Style/plugins/fontawesome-free/css/all.min.css" />
+    <!-- Theme style -->
+    <link rel="stylesheet" href="~/Style/dist/css/adminlte.min.css" />
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="~/Style/Css/Main.css" />
+    <link rel="stylesheet" href="~/Css/global.css" />
+    
+     <!-- Plugins CSS (DataTables, Select2, etc) can be added here as needed -->
+     <link rel="stylesheet" href="~/Style/plugins/sweetalert2/sweetalert2.min.css">
+    
+    <style>
+        /* Add any critical overrides here */
+    </style>
+</head>
+<body class="hold-transition sidebar-mini">
+    <div class="wrapper">
+        <!-- Preloader -->
+        <div class="preloader flex-column justify-content-center align-items-center">
+            <img class="animation__wobble" src="~/Style/dist/img/th.jpg" alt="AdminLTELogo" height="60" width="60">
+        </div>
+
+        <!-- Navbar -->
+        <nav class="main-header navbar navbar-expand navbar-dark">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                     <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+                </li>
+                 <li class="nav-item d-none d-sm-inline-block">
+                        <a href="#" class="nav-link">ERP - ACTIVA (.NET Core)</a>
+                 </li>
+            </ul>
+
+             <ul class="navbar-nav ml-auto">
+                 <li class="nav-item">
+                        <a class="nav-link" data-widget="fullscreen" href="#" role="button">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </a>
+                    </li>
+             </ul>
+        </nav>
+
+        <!-- Main Sidebar Container -->
+        <aside class="main-sidebar sidebar-dark-primary elevation-4">
+             <a href="#" class="brand-link">
+                   <span class="brand-text font-weight-light">ACTIVA</span>
+             </a>
+
+             <div class="sidebar">
+                 <!-- Use a ViewComponent to render this dynamically later -->
+                 <nav class="mt-2">
+                     <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+                        <!-- Mock Static Menu for Verification -->
+                        <li class="nav-item">
+                             <a href="@Url.Action("Index", "Home")" class="nav-link">
+                                 <i class="nav-icon fas fa-home"></i>
+                                 <p>Inicio</p>
+                             </a>
+                        </li>
+                        <li class="nav-item">
+                             <a href="#" class="nav-link">
+                                 <i class="nav-icon fas fa-shield-alt"></i>
+                                 <p>Seguridad <i class="right fas fa-angle-left"></i></p>
+                             </a>
+                             <ul class="nav nav-treeview">
+                                 <li class="nav-item">
+                                     <a href="@Url.Action("Contratos", "Seguridad")" class="nav-link">
+                                         <i class="far fa-circle nav-icon"></i>
+                                         <p>Contratos</p>
+                                     </a>
+                                 </li>
+                             </ul>
+                        </li>
+                        <li class="nav-item">
+                             <a href="#" class="nav-link">
+                                 <i class="nav-icon fas fa-boxes"></i>
+                                 <p>Logística <i class="right fas fa-angle-left"></i></p>
+                             </a>
+                             <ul class="nav nav-treeview">
+                                 <li class="nav-item">
+                                     <a href="@Url.Action("UnidadMedida", "Logistica")" class="nav-link">
+                                         <i class="far fa-circle nav-icon"></i>
+                                         <p>Unidad de Medida</p>
+                                     </a>
+                                 </li>
+                                 <li class="nav-item">
+                                     <a href="@Url.Action("Marca", "Logistica")" class="nav-link">
+                                         <i class="far fa-circle nav-icon"></i>
+                                         <p>Marca</p>
+                                     </a>
+                                 </li>
+                                 <li class="nav-item">
+                                     <a href="@Url.Action("Familia", "Logistica")" class="nav-link">
+                                         <i class="far fa-circle nav-icon"></i>
+                                         <p>Familia</p>
+                                     </a>
+                                 </li>
+                             </ul>
+                        </li>
+                        <li class="nav-item">
+                             <a href="#" class="nav-link">
+                                 <i class="nav-icon fas fa-cash-register"></i>
+                                 <p>Caja Chica <i class="right fas fa-angle-left"></i></p>
+                             </a>
+                             <ul class="nav nav-treeview">
+                                 <li class="nav-item">
+                                     <a href="@Url.Action("Operacion", "CajaChica")" class="nav-link">
+                                         <i class="far fa-circle nav-icon"></i>
+                                         <p>Operaciones</p>
+                                     </a>
+                                 </li>
+                             </ul>
+                        </li>
+                        <!-- Dynamic Menu Items will go here -->
+                        @if(menuItems != null)
+                        {
+                            // Recursively render menu items (omitted for brevity in this initial port)
+                        }
+                     </ul>
+                 </nav>
+             </div>
+        </aside>
+
+        <!-- Content Wrapper -->
+        <div class="content-wrapper">
+            <section class="content-header">
+                <div class="container-fluid">
+                   <!-- Breadcrumbs or Header content -->
+                </div>
+            </section>
+
+            <!-- Main content -->
+            <section class="content">
+                 @RenderBody()
+            </section>
+        </div>
+
+        <!-- Control Sidebar (Profile) -->
+         <aside class="control-sidebar control-sidebar-dark">
+              <div class="p-3">
+                  <h5>Perfil de Usuario</h5>
+                  <p>Usuario: @userName</p>
+                  <a href="@Url.Action("Logout", "Account")" class="btn btn-danger btn-sm">Cerrar Sesión</a>
+              </div>
+         </aside>
+
+         <!-- Footer -->
+         <footer class="main-footer">
+                <strong>Copyright &copy; 2026 <a href="#">FAJESA SOLUCIONES</a>.</strong>
+                Todos los derechos reservados.
+                <div class="float-right d-none d-sm-inline-block">
+                    <b>Version</b> 2.0 (Core)
+                </div>
+            </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="~/Style/plugins/jquery/jquery.min.js"></script>
+    <script src="~/Style/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/Style/dist/js/adminlte.js"></script>
+    <script src="~/Style/plugins/sweetalert2/sweetalert2.min.js"></script>
+    
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,113 @@
+@{
+    Layout = null;
+    var locales = ViewBag.Locales as List<LICL_ERP_FAJ.Core.Entities.Cls_Login_BE>;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registro & Control</title>
+    <link rel="stylesheet" href="~/static/lib/bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="~/static/lib/font-awesome/css/font-awesome.css">
+    <link rel="stylesheet" href="~/static/css/main.css">
+    <link rel="stylesheet" href="~/static/lib/metismenu/metisMenu.css">
+    <link rel="stylesheet" href="~/static/lib/animate.css/animate.css">
+</head>
+
+<body class="login">
+
+    <div class="form-signin">
+        <div class="thumbnail">
+            <img src="~/img/Logo_Empresa.jpg" style="width: 200px; height: 200px; background-color: #1f71b8">
+        </div>
+
+        <hr>
+        <div class="tab-content">
+            <div id="login" class="tab-pane active">
+                <form method="post" action="@Url.Action("Login", "Account")" class="form-horizontal">
+                    <p class="text-muted text-center">
+                        Ingresar usuario y contraseña
+                    </p>
+
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger">
+                            @ViewBag.Error
+                        </div>
+                    }
+
+                    <div class="form-group">
+                        <div class="col-md-10">
+                            <div class="input-group">
+                                <span class="input-group-addon"><i class="fa fa-user"></i></span>
+                                <input type="text" id="usuario" name="usuario" class="form-control" placeholder="Ingresar Usuario" maxlength="15" value="@ViewBag.Usuario" required />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="col-md-10">
+                            <div class="input-group">
+                                <span class="input-group-addon"><i class="fa fa-sitemap"></i></span>
+                                <select id="codUnidadNegocio" name="codUnidadNegocio" class="form-control" onchange="this.form.submit()" >
+                                    <option value="">Seleccione Unidad de Negocio</option>
+                                    @if (locales != null)
+                                    {
+                                        foreach (var local in locales.Select(x => new { x.CodSede, x.NomSede }).Distinct())
+                                        {
+                                            <option value="@local.CodSede">@local.NomSede</option>
+                                        }
+                                    }
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    <div class="form-group">
+                        <div class="col-md-10">
+                            <div class="input-group">
+                                <span class="input-group-addon"><i class="fa fa-map-marker"></i></span>
+                                <select id="codLocal" name="codLocal" class="form-control">
+                                    <option value="">Seleccione Local</option>
+                                      @if (locales != null)
+                                    {
+                                        foreach (var local in locales)
+                                        {
+                                             <option value="@local.CodLocal">@local.NomLocal</option>
+                                        }
+                                    }
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                
+
+                    <div class="form-group">
+                        <div class="col-md-10">
+                            <div class="input-group">
+                                <span class="input-group-addon"><i class="fa fa-key"></i></span>
+                                <input type="password" id="password" name="password" class="form-control" placeholder="Ingrese Contraseña" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-lg btn-primary btn-block">Acceder</button>
+                    
+                </form>
+            </div>
+        </div>
+        <hr>
+        <p class="text-muted text-center">
+            ERP ACTIVA NET CORE
+        </p>
+    </div>
+
+    <script src="~/static/lib/jquery/jquery.js"></script>
+    <script src="~/static/lib/bootstrap/js/bootstrap.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1208 @@
+﻿/*ESTILOS QUE SE UTILIZARA PARA LA EDICION DEL SISTEMA*/
+/*====================================================*/
+.icon:hover{
+    color:#ced79e;
+}
+.lblEncuesta{
+    font-family:'Russo One', sans-serif;
+    text-shadow:2px 3px 9px #636161;
+    font-size: 30px;
+    font-weight: bold;
+    color: #e9e6e6;
+    
+}
+
+.fondoIcono {
+    font-size:15px;  color: #f3f3f3;    background: #0655A3; padding:5px; border:1px inset;
+} 
+.ctl00_Mnu_Principaln0 {
+     color:#000;
+ }
+ .ctl00_Mnu_Principaln0 :hover{
+     
+     background:#e9e9e9;
+      border-top:5px solid #d69400;
+ } 
+ 
+.tabla_completa {
+    width: 100%;
+    height: 18px;
+}
+
+.margenes_estandar {
+    margin: 20px;
+}
+.fondoTabla {
+     background:#E9E9E9;
+     border:1px solid #c0c0c0;
+}
+
+.imagenLogo {
+    background-image: url("../Imagenes/Logo01.png");
+    width: 100px;
+    height: 175px;
+}
+.fondoVirtual {
+    background-image: url("../../../Imagenes/001.jpg");
+    
+}
+
+.label_menu a:link {
+    color: #000;
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+    transform-style: preserve-3d;
+    transition: 1s;
+}
+
+.label_menu a:hover {
+        color: #830E06;
+}
+
+.Titulo_SistemaGestionAcademica {
+    font-family: 'Russo One', sans-serif;
+    font-size: 25px;
+    font-weight: lighter;
+    color: #F0F8FF;
+    background-color: #0655A3;
+    
+}
+.logo {
+    -webkit-transition: opacity 1s; /* Safari */
+    -webkit-perspective: 700;
+    transform-style: preserve-3d;
+    transition: 2s;
+    width: 170px;
+    height: auto;
+}
+.Titulo_Cabezera {
+    font-weight: bold;
+    font-family: 'Pathway Gothic One', sans-serif;
+    height: 32px;
+    font-size: 15px;
+    font-weight: lighter;
+    color: #F0F8FF;
+    background: linear-gradient(to bottom, #693333 0%,#693333 50%,rgb(74, 35, 35) 100%)/*#e1711d*/; /*background:#830E06;*/
+    box-shadow: 1px 1px 8px black;
+    text-align: center;
+}
+.Titulo_CabezeraLogin {
+    font-weight: bold;
+    font-family: FjallaOne;
+    height: 25px;
+    font-size: 15px;
+    font-weight: lighter;
+    color: #0655A3;
+    background:#0291DD;
+}
+.header_Color { 
+    background-color:#fff;
+    }
+.fieldset_vc {
+     background:#fff;
+     background-image:url(../../../Imagenes/fondobolitasTransparentes.png);
+     width:813px;
+     height:auto;
+     border-color:#f3b221;
+
+
+}
+.Menu_Principal_VC {
+    font-weight: bold;
+    font-family: 'Fjalla One', sans-serif;
+    height: 35px;
+    font-size: 15px;
+    background-image:linear-gradient(to bottom, #006b79 0%, #c8c8c8 19%, #e2e2e2 69%, #d7d7d7 100%);
+    box-shadow:1px 1px 5px;
+    border-bottom:3px solid rgb(0, 107, 121);
+}
+.Menu_Principal {
+    font-weight: bold;
+    font-family: 'Fjalla One', sans-serif;
+    height: 35px;
+    font-size: 15px;
+    font-weight: 400;
+    background-image:linear-gradient(to bottom, #777 0%, #c8c8c8 19%, #e2e2e2 69%, #d7d7d7 100%);
+    box-shadow:1px 1px 5px;
+    border-bottom:1px solid #C8C8C8;
+}
+.ctl00_Mnu_Principal_1 {
+    color: #000;
+}
+
+Menu_Principal_item {
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.Titulo_submenu {
+    border-top: 2px solid #a1a1a0;
+    border-bottom: 1px solid #666;
+    font-weight: bold;
+    font-family: Orbitron;
+    height: 30px;
+    font-size: 15px;
+    font-weight: lighter;
+    color: #0655A3; /*background:#e1711d;*/
+    background:linear-gradient(0deg, #d2d2d2 0%,#989897 100%);
+    /*box-shadow: 1px 1px 8px black;*/
+    -webkit-animation-name: sistema; /* Chrome, Safari, Opera */
+    -webkit-animation-duration: 2s; /* Chrome, Safari, Opera */
+    -webkit-animation-delay: 2s; /* Chrome, Safari, Opera */
+    animation-name: sistema1;
+    animation-duration: 2s;
+    animation-delay: 2s;
+    right: 62px;
+    text-shadow:1px 1px 3px #fff;
+}
+.iconoVC {
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px; /*text-shadow: 2px 2px 4px #c1c1c1;*/
+    background: #e1711d;
+    background-image: url(../../../Imagenes/fondobolitasTransparentes.png);
+}
+    .Titulo_submenuVC {
+    /*border-top: 2px solid #ccc;
+    border-bottom: 2px solid #ccc;*/
+    font-weight: bold;
+    font-family: 'Anton', sans-serif;
+    height: 30px;
+    font-size: 15px;
+   /* border-bottom:5px solid #e1711d;*/
+    font-weight: lighter;
+    color: #BB0202; /*background:#e1711d;*/
+     padding:5px;
+    background: /*rgb(14, 156, 175)*/#06550A3;
+    /*background-image: url(../../../Imagenes/fondobolitasTransparentes.png);*/
+}
+.label_stylo {
+    font-family: 'Francois One', sans-serif;
+    font-size: 15px;
+    color: #000;
+    font-weight:700;
+    margin-bottom: 0px;
+}
+.caja_stylo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #666;
+}
+.text_area_stylo {
+    max-width: 300px;
+    Max-height: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #666;
+}
+.radio_boton_stylo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    color: #666;
+    padding: 10px 11px;
+    box-shadow: none;
+    margin-bottom: 0px;
+}
+
+.titulo_tabla_oscura {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Play', sans-serif;
+    height: 35px;
+    font-size: 20px;
+    font-weight: lighter;
+    color: #F0F8FF;
+    background: rgb(0, 107, 121);
+   /* box-shadow: 1px 1px 8px black;*/
+    border-top: 2px solid #e1711d;
+    border-bottom: 2px solid #e1711d;
+ 
+}
+.fondoIconoOscuro {
+    border-top: 2px solid #d36625;
+    border-bottom:2px solid #d36625;
+    background: #e1711d;
+    border-right:4px solid #e1711d;
+    color:white;
+    font-weight: bold;
+    width:4%;
+    padding: 5px;
+    font-size:20px;
+}
+
+
+.styleimg {
+    width: 48px;
+    height: 48px;
+}
+
+.styleEspacio {
+    width: 100%;
+    height: 60px;
+}
+
+.CssPago {
+    overflow: auto;
+}
+
+.HidenColumn {
+    display: none;
+}
+
+.KardexAlumno {
+    background-color: #F0F8FF;
+    width: 73%;
+    border: 2px double #063173;
+}
+
+.Boton02 {
+    -moz-box-shadow: inset 0px 1px 0px 0px #fff6af;
+    -webkit-box-shadow: inset 0px 1px 0px 0px #fff6af;
+    box-shadow: inset 0px 1px 0px 0px #fff6af;
+    background-color: #ffec64;
+    -moz-border-radius: 6px;
+    -webkit-border-radius: 6px;
+    border-radius: 6px;
+    border: 1px solid #ffaa22;
+    display: inline-block;
+    cursor: pointer;
+    color: #333333;
+    font-family: arial;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 2px 10px;
+    text-decoration: none;
+    text-shadow: 0px 1px 0px #ffee66;
+}
+.Boton02:hover 
+.combo_stylo {
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 13px;
+    background-image: linear-gradient(to top,#eee 0,#fff 50%);
+    padding: 0 0 0 8px;
+    border: 1px solid #ababab;
+    text-transform: uppercase;
+    margin-bottom: 0px;
+    height: 18px;
+}
+
+.Caja_Obligatorios {
+    background: #FFf;
+    margin-top: 1px;
+    border: #C30707 solid 1px;
+    
+    background: #FFf;
+    font-family: 'Fjalla One', sans-serif;
+    font-weight: 700;
+}
+.Caja_Obligatorios02 {
+    background: rgb(255, 255, 255);
+    margin-top: 1px;
+    border: #6C6D6F 1px solid;
+    height: 15px;
+    padding: 2px;
+}
+.Caja_Obligatorios02:focus {
+        background: rgba(72, 72, 72, 0.25);
+        color: #000;
+        box-shadow: 1px 1px 3px ##D1D1D1;
+    }
+.Caja_Obligatorios:active {
+    background: #FFF5DF;
+    margin-top: 1px;
+    border: #fff 1px solid;
+    font-style: italic;
+    color: #e73c00;
+    box-shadow: 1px 1px 3px #fff;
+}
+.Caja_noObligatorios {
+    background-position: 0% 0%;
+    margin-top: 1px;
+    border: #ccc solid 1px;
+    background-image: linear-gradient(to top,#eee 0,#fff 50%);
+    font-family: 'Fjalla One', sans-serif;
+    margin-bottom: 2px;
+    background-color: #FFf;
+    background-repeat: repeat;
+    background-attachment: scroll;
+}
+
+ .Caja_noObligatorios:focus {
+        color: #000;
+        border-color: #69bf29;
+    }
+
+.Caja_desabilitada {
+    color: #cf0404;
+    font-weight: 400;
+    margin-top: 1px;
+    height: 25px;
+    padding: 4px;
+    font-size: 15px;
+    font-family: 'Fjalla One', sans-serif;
+}
+
+.Texto_Mayuscula {
+    color: #000000;
+    font-family: 'Monotype Corsiva';
+    text-transform: uppercase;
+    font-size: large;
+}
+
+.FondoAplicacion {
+    background: url(../Imagenes/FondoGrid.png),rgba(0,0,0,.1);
+    }
+
+.H_Panel {
+    border: 4px solid #c8c8c8;
+    color: Black;
+    background:#F2F2F2 ;
+    text-align: left;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 163px;
+    border-radius:1px;
+    padding: 0px;
+  
+}
+
+.HL01 A:link {
+    padding: 5px 0px 0px 5px;
+    margin: 0px;
+    border: 1px solid #C8C8C8;
+    font-size: 12px;
+    color: #ffffff;
+    font-family: 'Roboto Condensed', sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-image: url(http://jsdconsulting.pe/img/page_bottom_bkg.jpg);
+    width: 170px;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+    z-index: 60;
+}
+
+.HL01 A:visited {
+    padding: 5px 0px 0px 5px;
+    margin: 0px;
+    border: 1px solid #C8C8C8;
+    font-size: 11px;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #454344;
+    width: 170px;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+}
+
+.HL01 A:hover {
+    padding: 5px 0px 0px 5px;
+    margin: 0px;
+    border: 1px solid #C8C8C8;
+    font-size: 12px;
+    color:#ccc ;
+    font-family: 'Roboto Condensed', sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #830E06;
+    width: 170px;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+}
+
+.HL02 A {
+    margin-left: 0px;
+    margin-right: 20px;
+}
+.HL02 A:link {
+        font-family: Calibri;
+        font-size: 16px;
+        color: #666;
+        text-decoration: none;
+    }
+.HL02 A:visited {
+        font-family: Calibri;
+        font-size: 16px;
+        color: #bf2;
+        text-decoration: none;
+    }
+
+.HL02 A:hover {
+        font-family: Calibri;
+        font-size: 16px;
+        color: red;
+        text-decoration: none;
+    }
+.HL05 A:link {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #454545;
+    text-decoration: none;
+    background-color: #E6E6E6;
+}
+
+.HL05 A:visited {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #454545;
+    text-decoration: none;
+    background-color: #E6E6E6;
+}
+
+.HL05 A:hover {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #901613;
+    text-decoration: underline;
+    background-color: #E6E6E6;
+}
+
+.HL03 A:link {
+    padding: 5px 5px 0px 5px;
+    margin: 0px;
+    font-size: 11px;
+    color: #121212;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+    z-index: 50;
+    width: auto;
+    background-image: url( '../Imagenes/Barra04.jpg' );
+    background-repeat: repeat-x;
+}
+.HL03 A:visited {
+    padding: 5px 5px 0px 5px;
+    margin: 0px;
+    font-size: 11px;
+    color: #121212;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    width: auto;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+    background-image: url( '../Imagenes/Barra04.jpg' );
+    background-repeat: repeat-x;
+}
+
+.HL03 A:hover {
+    padding: 5px 5px 0px 5px;
+    margin: 0px;
+    font-size: 11px;
+    color: #121212;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #b60a16;
+    width: auto;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+}
+
+.HL04 A:link {
+    padding: 5px 5px 0px 5px;
+    margin: 0px;
+    font-size: 11px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #121212;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+    z-index: 50;
+    width: auto;
+    border-top-style: solid;
+    border-top-width: 1px;
+    border-top-color: white;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: white;
+}
+
+.HL04 A:visited {
+    padding: 5px 5px 0px 5px;
+    margin: 0px;
+    font-size: 11px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #121212;
+    width: auto;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+    border-top-style: solid;
+    border-top-width: 1px;
+    border-top-color: white;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: white;
+}
+
+.HL04 A:hover {
+    padding: 5px 5px 0px 5px;
+    margin: 0px;
+    font-size: 11px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #121212;
+    width: auto;
+    height: 20px;
+    border-collapse: collapse;
+    display: block;
+    border-top-style: solid;
+    border-top-width: 1px;
+    border-top-color: white;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: white;
+}
+#Tabla1 {
+    font-weight: bold;
+    font-size: 10px;
+    color: black;
+    font-family: Verdana;
+}
+
+.TextoGerencial {
+    font-family: 'Russo One', sans-serif;
+    font-size: 35px;
+    color: #000;
+    font-weight: 400;
+}
+
+.PrettyMenu .AspNet-Menu-Vertical {
+    position: relative;
+    top: 3em;
+    left: 0;
+    z-index: 300;
+}
+
+.Texto01Oscuro {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #454545;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.TextSubtitulo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.Texto01Error {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #B60A16;
+    font-weight: bold;
+}
+.icofon {
+     background:linear-gradient(0deg, #012f35 0%,#0655A3 100%);
+     padding-top:0px;
+     border-bottom:1px solid #666;
+     text-align: right;
+  }
+.Caja_1 {
+    border:1px solid #bebebe;
+    font-size: 12px;
+    font-family: 'Fjalla One', sa0ns-serif;
+    font-weight:700;
+     padding:2px;
+     background:#d4d0d0;
+}
+.Caja_2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    background-image: linear-gradient(to top,#eee 0,#fff 50%);
+    padding: 0 0 0 8px;
+    border: 1px solid #ccc;
+    height: 20px;
+}
+.Caja_fecha {
+    border: #ccc solid 1px;
+    font-size: 12px;
+    font-family: 'Fjalla One', sa0ns-serif;
+    background-image:linear-gradient(to top,rgba(183, 231, 236, 0.66) 0,rgba(183, 231, 236, 0.61) 50%);
+    padding:2px;
+    font-weight:700;
+}
+
+.Caja01 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    border: 1px solid #454545;
+    padding: 2px;
+    margin-left: 0px;
+    margin-right: 1px;
+    margin-top: 1px;
+}
+
+.Caja03 {
+    color: #990000;
+    border: 1px solid #454545;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.Caja04 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    border: 1px solid #454545;
+    padding: 2px;
+    margin: 1px;
+    text-transform: uppercase;
+    cursor: text;
+}
+.Caja02 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    border: 1px solid #454545;
+    padding: 2px;
+    text-transform: uppercase;
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-bottom: 1px;
+}
+
+.Titulo01 {
+    font-family: arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #454545;
+}
+
+.Titulo011 {
+    font-family: arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.Titulo02 {
+    font-family: arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #901613;
+}
+
+.Titulo05 {
+    font-family: arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #A4A4A4;
+}
+
+.Boton01 {
+    background:linear-gradient(to bottom, #e1711d 0%,#CE5C07 50%,rgb(216, 142, 6) 100%);
+    font-size: 14px;
+    border: 1px solid rgb(241, 25, 24);
+    border-radius: 4px;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    line-height: 1.428571429;
+    padding: 3px 6px;
+    font-family: 'Russo One', sans-serif;
+    text-align: center;
+    cursor: pointer;
+    color: rgba(255,255,255, 0.9);
+    
+}
+
+ta {
+    background-color: #1D364E;
+    box-shadow: 1px 4px 10px #484848;
+    font-family: 'Fjalla One', sans-serif;
+    height: 35px;
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 2px;
+}
+
+.Boton01:hover {
+    background: #D36625; /* Old browsers */
+    background: -moz-linear-gradient(top, ##D36625 0%, #ff1500 50%, #D36625 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ff3019), color-stop(50%,#ff1500), color-stop(100%,#cf0404)); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(top, #ff3019 0%,#ff1500 50%,#cf0404 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(top, #ff3019 0%,#ff1500 50%,#cf0404 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(top, #ff3019 0%,#ff1500 50%,#cf0404 100%); /* IE10+ */
+    background: linear-gradient(to bottom, #ff3019 0%,#ff1500 50%,#cf0404 100%); /* W3C */
+    border: 1px solid red;
+    font-family: 'Russo One', sans-serif;
+}
+
+.BotonLogin {
+    -webkit-border-radius: 5;
+    -moz-border-radius: 5;
+    border-radius: 5px;
+    font-family: Georgia;
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    padding: 1px 4px 2px 4px;
+    margin: 0px;
+    width: 100px;
+    position: relative;
+    height: 40px;
+    -webkit-transition: padding 1s; /* For Safari 3.1 to 6.0 */
+    transition: padding 1s;
+    top: 0px;
+    left: 1px;
+    background: linear-gradient(to bottom, #FB2321 0%,#d70000 50%,rgb(251, 35, 33) 100%);
+    box-shadow:1px 1px 10px #121212;
+}
+.BotonLogin:hover {
+        background: linear-gradient(to bottom, #336699 0%,rgb(2, 104, 132) 50%,#083F77 100%);
+        padding: 5px;
+    }
+.Boton04 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #FFFFFF;
+    font-weight: bold;
+    background-color: #901613;
+    border: 1px solid #901613;
+    height: 18px;
+}
+
+.Boton05 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #D70000;
+    font-weight: bold;
+    background-color: #F3F3F3;
+    border: 1px solid Black;
+    padding: 1px 4px 2px 4px;
+    width: 84px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+
+.Boton06 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: Black;
+    font-weight: bold;
+    background-color: #F3F3F3;
+    border: 1px solid Black;
+    padding: 1px 4px 2px 4px;
+    width: 84px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+
+.BotonEntradas {
+    background:#FFAA00 !important;
+    text-shadow:2px 2px 2px rgba(0,0,0,0.5);
+    cursor:pointer!important;
+    color:#fff;
+    font-size:18px!important;
+    width:200px;
+    height:40px;
+    -webkit-border-radius:5px;
+}
+.BotonEntradas:hover 
+{
+.Boton_1 {
+    border: 1px solid #336699;
+    font-weight: bold;
+    font-size: 10px;
+    color: white;
+    font-family: Verdana;
+    background-color: #336699;
+    margin-bottom: 0px;
+}
+
+margin-bottom: 0px;
+}
+
+.Borde_01 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    border: 1px dashed #454545;
+    padding: 2px;
+    margin: 1px;
+    background-image: url("../Imagenes/textura.png");
+}
+
+.Borde_02 {
+    font-family: Arial, Helvetica, sans-serif;
+    border: #666 solid 8px;
+    margin: 1px;
+    background-color: rgba(255, 255, 255, 0.82);
+    width: 580px;
+    height: 316px;
+    /*box-shadow:5px 5px 5px rgba(58, 58, 58, 0.32);*/
+    border-radius: 5px;
+}
+
+.Titulo03 {
+    background-color: #E6E7E9;
+    font-size: 11px;
+    font-weight: bold;
+    font-family: arial, Helvetica, sans-serif;
+    color: #B60A16;
+}
+
+.Titulo04 {
+    font-size: 11px;
+    font-weight: bold;
+    font-family: arial, Helvetica, sans-serif;
+    color: #B60A16;
+}
+
+.Titulo84 {
+    font-size: 11px;
+    font-weight: bold;
+    font-family: arial, Helvetica, sans-serif;
+    color: Green;
+}
+set {
+    background-color: #F3F3F3;
+}
+
+.fieldset {
+    height: auto;
+    width: 813px;
+    margin-bottom: 10px;
+    background-image: url("../Imagenes/lateral.png");
+    border-color: White;
+}
+
+
+
+
+
+
+.mGrid {
+    font-weight: normal;
+    margin: 5px 20px 10px 0;
+    border: 1px solid #CB85301;
+    border-collapse: collapse;
+    color: #FFFFFF;
+
+}
+.mGrid .GridAlternateRow {
+    color: #000000;
+    background-color: red;
+    font-weight: normal;
+    font-size: 10px;
+}
+
+.mGrid td {
+    padding: 1px;
+    border: solid 1px #6d6d6f;
+    font-size: 12px;
+    color: #2d2d2d;
+    font-weight:700;
+    font-family: 'Francois One', sans-serif;
+}
+
+.mGrid th {
+    padding: 4px 2px;
+    color: #fff;
+    background:#0655A3;
+    border: solid 1px #6d6d6f;
+    font-size: 13px;
+    font-family: 'Francois One', sans-serif;
+    font-weight: normal;
+}
+
+
+.mGrid .alt {
+    background:#f5f5f5 url(grd_alt.png) repeat-x top;
+}
+
+.mGrid .SelectedRowStyle {
+    background: rgba(51, 102, 153, 0.25);
+}
+
+.mGrid .pgr {
+    background: #424242 url(grd_pgr.png) repeat-x top;
+}
+
+.mGrid .pgr table {
+        margin: 5px 0;
+    }
+
+.mGrid .pgr td {
+        border-width: 0;
+        padding: 0 6px;
+        border-left: solid 1px #666;
+        font-weight: bold;
+        color: #fff;
+        background-color: Red;
+        line-height: 12px;
+    }
+
+.mGrid .pgr a {
+        color: #666;
+        text-decoration: none;
+    }
+
+.mGrid .pgr a:hover {
+            color: #000;
+            text-decoration: none;
+        }
+
+.alturamenu {
+    padding: 5px;
+}
+
+
+
+.ctl00_Mnu_Principal_7 {
+    background: linear-gradient(to bottom, #e6e6e6 0%, #c8c8c8 19%, #e2e2e2 69%, #d7d7d7 100%);
+    border-color: #e6e6e6;
+    -webkit-transition: background 2s; /* Safari */
+    transition: background 2s;
+    
+    /*background: #6D6967;
+    border-color: #e6e6e6;
+    -webkit-transition: background 2s; 
+    transition: background 2s;*/
+}
+
+.ctl00_Mnu_Principal_7:hover {
+        
+    border-color:#C8C8C8;
+        box-shadow: 3px 3px 3px;
+
+    background-image:linear-gradient(to bottom, #545454 0%,rgb(125, 125, 125) 50%,#c8c8c8 100%);
+        /*border-color: #e6e6e6;*/
+        /*box-shadow: 3px 3px 3px;*/
+    }
+
+.ctl00_Mnu_Principal_6 {
+    font-family: 'Francois One', sans-serif;
+    color:#3E3C3C;
+    font-size: 12px;
+}
+
+    .ctl00_Mnu_Principal_6:hover {
+        color: #000;
+    }
+
+.asterisco {
+    width: 6px;
+    color: Red;
+}
+
+.Panel_color_Oscuro {
+    background-color: rgba(200, 200, 200, 0.42);
+}
+
+
+.virtualclassTitulo {
+    text-align: center;
+    font-weight: bold;
+    color: rgba(255,255,255, 1);
+    font-size: 14pt;
+    padding: 8px;
+    background-color: #830E06;
+    font-family: FjallaOne;
+    color: #fff;
+    box-shadow: 2px 2px 10px #121212;
+}
+
+.virtualclassLabel {
+    font-family: 'Francois One', sans-serif;
+    font-size: 15px;
+    color: #000;
+    font-weight: 400;
+}
+
+
+.virtualclassLabelMenu {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.428571429;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.virtualclassCaja {
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    line-height: 1.428571429;
+    color: #555;
+    padding: 6px 12px;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+}
+
+.virtualclassBoton {
+    font-size: 14px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    line-height: 1.428571429;
+    padding: 6px 12px;
+    text-align: center;
+    cursor: pointer;
+    background: rgba(45,88,115, 1);
+    color: rgba(255,255,255, 0.9);
+}
+
+.virtualcolor {
+    background-color: #666;
+    box-shadow: 5px 5px 30px #343637;
+}
+
+
+
+.virtualclassImagen {
+    box-shadow: 0 0 0 5px #f3f3f3;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: #FCFCFC;
+    margin-bottom: 20px;
+    -webkit-transition: opacity 1s; /* Safari */
+    transition: opacity 1s;
+    opacity: 1;
+}
+
+    .virtualclassImagen:hover {
+        opacity: 0.7;
+        filter: alpha(opacity=70);
+    }
+
+.virtualclassSubMenu {
+    font-weight: bold;
+    font-family: Orbitron;
+    height: 35px;
+    font-size: 15px;
+    font-weight: lighter;
+    color: #F0F8FF; /*background:#830E06;*/
+    background: #e1711d;
+    box-shadow: 1px 1px 8px black;
+}
+
+.Fon-Login {
+     background-image: url("../Imagenes/fondomanzana.jpg");
+      /*box-shadow:inset 0 0 200px rgba(0, 0, 0, 0.5);*/
+}
+.Malla-Login {
+     background-image: url("../Imagenes/malla-informatica-Login-Empleados01.jpg");
+      /*box-shadow:inset 0 0 200px rgba(0, 0, 0, 0.5);*/
+}
+
+.Malla-Login01 {
+     background-image: url("../Imagenes/malla-informatica-Login-Empleados.jpg");
+      box-shadow:inset 0 0 200px rgba(0, 0, 0, 0.5);
+}
+
+/* DATOS GERENCIALES*/
+.PortalGerencialTop {
+    font-weight:lighter;
+    font-family: 'Roboto Condensed', sans-serif;
+    height:25px;
+    background:rgb(57, 57, 57) none repeat scroll 0 0;
+    color:#F2F2F2;
+    font-size:25px;
+}
+
+.PortalGerencialSubTop{
+    font-weight:lighter;
+    background-image:url(http://jsdconsulting.pe/img/page_bottom_bkg.jpg);
+    border-bottom:2px solid #EBEAEA;
+    color:#CED79E;
+    font-size:25px;
+    height:25px;
+}
+.PortalGerencialSubMenu{
+    font-weight:lighter;
+    font-family: 'Roboto Condensed', sans-serif;
+    background:#6D6D6F;
+    border-top:2px solid #6D6D6F;
+    border-top:2px solid #6D6D6F;
+    color:#ccc;
+    font-size:25px;
+    height:25px;
+}
+
+/* DATOS VIRTUAL CLASS*/
+
+.VirtualClassTop {
+    font-weight:lighter;
+    font-family: 'Roboto Condensed', sans-serif;
+    height:25px;
+    background:#99001C;
+    color:#CED79E;
+    font-size:25px;
+}
+.VirtualClassSubTop{
+    font-weight:lighter;
+    background-image:url(http://jsdconsulting.pe/img/page_bottom_bkg.jpg);
+    border-bottom:2px solid #EBEAEA;
+    color:#CED79E;
+    font-size:25px;
+    height:25px;
+}
+.VirtualClassSubMenu{
+    font-weight:lighter;
+    font-family: 'Roboto Condensed', sans-serif;
+    background:#6D6D6F;
+    border-top:2px solid #6D6D6F;
+    border-top:2px solid #6D6D6F;
+    color:#ccc;
+    font-size:25px;
+    height:25px;
+}
+
+.GridPager a,
+.GridPager span {
+    display: inline-block;
+    padding: 1px 9px;
+    margin-right: 2px;
+    border-radius: 3px;
+    box-shadow: inset 0px 1px 0px rgba(255,255,255, .8), 0px 1px 3px rgba(0,0,0, .1);
+    text-shadow: 0px 1px 0px rgba(255,255,255, 1);
+}
+
+.GridPager a {
+    background-color: #f5f5f5;
+    color: #969696;
+    border: 1px solid #969696;
+}
+
+.GridPager span {
+    background: steelblue;
+    box-shadow: inset 0px 0px 8px rgba(0,0,0, .5), 0px 1px 0px rgba(255,255,255, .8);
+    color: #f0f0f0;
+    text-shadow: 0px 0px 3px rgba(0,0,0, .5);
+    border: 1px solid #3AC0F2;
+}
+
+.GridPager tr td {
+    border: none;
+}

@@ -1,0 +1,236 @@
+﻿body
+{
+    background-color: White;
+    font-size: .75em;
+    font-family: Verdana, Helvetica, Sans-Serif;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+}
+
+input {
+    border: 2px solid gray;
+    -webkit-box-shadow:
+      inset 0 0 8px  rgba(0,0,0,0.9),
+            0 0 16px rgba(0,0,0,0.9);
+    -moz-box-shadow:
+      inset 0 0 8px  rgba(0,0,0,0.9),
+            0 0 16px rgba(0,0,0,0.9);
+    box-shadow:
+      inset 0 0 8px  rgba(0,0,0,0.7),
+            0 0 16px rgba(0,0,0,0.7);
+    /*padding: 15px;*/
+    background: rgba(255,255,255,0.5);
+    margin: 0 0 10px 0;
+}
+
+input[type=text] {
+   /* Awesome styling */
+   width: 150px;
+}
+
+input[type=submit] {
+   /* Awesome styling */
+   border: 4px solid gray;
+   border-radius: 10px;
+   margin-left: 10px;
+}
+
+select 
+{border: 2px solid gray;
+  box-shadow:
+      inset 0 0 8px  rgba(0,0,0,0.3),
+            0 0 16px rgba(0,0,0,0.7);
+	margin: 0 0 10px 0;
+	    width: 150px;
+	}
+
+.formContent
+{
+	padding: 10px 5px 0px 5px; 
+}
+
+.formFieldContent
+{
+	padding: 15px 1px 15px 1px; 
+    overflow: auto;
+}
+.formLabel
+{
+	font-size:100%;
+	display:block;
+	float:left;
+	width:105px;
+	height:15px;
+	text-align:right;
+	margin:4px 5px 5px 0px;
+	vertical-align: middle;
+	color:#FFFFFF;
+}
+
+.formListContent
+{
+	float: left;
+    clear: both;
+	padding: 1px 1px 1px 1px;
+}
+
+.formTitle
+{
+	border-bottom: 2px solid #FFFFFF;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    color:#FFFFFF;
+}
+.lineForm 
+{
+   padding: 5px 0px 0px 0px;
+   display: table-row;
+   float: left;
+   clear: both;
+   width: 98%;
+}
+
+.line {
+   display: table-row;
+   clear: both;
+   float: left;
+   clear: both;
+   width: 98%;
+   margin-left: 30px;
+}
+
+.field {
+   float: left;
+   margin-left:1px;
+   padding: 2px 2px 2px 0px;
+}
+
+.buttons 
+{
+   clear: both;
+   padding-top: 15px;
+   text-align: center;
+   margin: 6px auto 0px auto;
+   border-top: 1px solid #CCC;
+}
+
+.leftButtons 
+{
+   clear: both;
+   margin: 15px 0px 0px 0px;
+   padding-top: 10px;
+   border-top: 1px solid #CCC;
+}
+
+/* TABLE
+----------------------------------------------------------*/
+
+table 
+{
+  border: solid 1px #5460ff;
+  border-collapse: collapse;
+  margin-right: 0px;
+}
+
+table td 
+{
+  padding: 5px;   
+  border: solid 1px #5460ff;
+}
+
+table th
+{
+  padding: 6px 5px;
+  text-align: center;
+ /* background-color: #e8eef4; */
+  border: solid 1px #5460ff;   
+}
+
+.headerList
+{
+	background-color: #5460ff;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+
+.headerListSmall
+{
+	background-color: #5460ff;
+	font-weight: normal;
+	color: #FFFFFF;
+	height: 2px;
+}
+
+
+.headerList a
+{
+	color: #FFFFFF;
+}
+
+.elementNumberItemList
+{			
+	text-align:right;
+}
+
+.elementStringItemList
+{
+	text-align:left;
+}
+
+
+.itemList
+{
+	background-color: #CFCFCF;
+}
+.itemList td 
+{
+  padding: 1px;   
+  border: solid 1px #5460ff;
+}
+.alternateItemList
+{
+	background-color: White;
+}
+
+.selectedItemList
+{
+	background-color: #D1DDF1;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+
+.editItemList
+{
+	background-color: #2461BF;
+}
+
+.editRowList
+{
+	background-color: #D8D8D8;
+}
+
+/* Dialog Message 
+___________________________________________________________*/
+.ntfMsg
+{
+    background: url( '../Images/Iconos/ajax-loader.gif' ) no-repeat 10px 10px;
+    background-position: left center
+}
+
+.ntfMsg h1, .ntfMsg h2 {
+	padding: 5px 5px 5px 50px; text-align: left
+}
+
+.editFields
+{
+	height:300px;
+	overflow:auto;
+	}
+.FooterStyle{
+    background-color: #1E90FF;
+    color: White;
+    text-align: right;
+}
